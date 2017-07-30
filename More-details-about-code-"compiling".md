@@ -11,3 +11,10 @@ new counter2; //just for test
 new counter5; //just for test
 //|-|
 ```
+
+It's important not to remove those service lines `//|+|` and `//|-|`, because script uses them as 'border' for included pieces of code.
+
+During extracting, script is looking for those line and remove previously included external code.
+It was designed for those cases where you continue to work with external libraries independently of main projects file and want to update external pieces of code.
+
+If you want to avoid removing included external code - just add `-nrinc` ('not remove included') to command line.
