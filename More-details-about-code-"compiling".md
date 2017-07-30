@@ -17,4 +17,6 @@ It's important not to remove those service lines `//|+|` and `//|-|`, because sc
 During extracting, script is looking for those line and remove previously included external code.
 It was designed for those cases where you continue to work with external libraries independently of main projects file and want to update external pieces of code.
 
-If you want to avoid removing included external code - just add `-nrinc` ('not remove included') to command line.
+If you want to avoid removing included external code - just add `-nrinc` directive ('not remove included') to command line.
+
+During "compiling", script also will try to remove previously included external code - if it's not desirable you also can use `-nrinc` directive in command line.
